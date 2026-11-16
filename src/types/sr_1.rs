@@ -35,6 +35,10 @@ impl<V: QuantityNum, U: Sr1Unit> Dimension for Sr1<V, U> {
 }
 
 impl_dimension_ops!(Sr1, Sr1Unit);
+impl_dimension_mul_with_unit!(
+    Sr1, Sr1Unit,
+    j_1::J1, j_1::J1Unit
+    => j_1_sr_1::J1_Sr1, j_1_sr_1::Lumen);
 
 pub trait Sr1Unit: Unit {}
 

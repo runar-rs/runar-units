@@ -53,6 +53,12 @@ impl_dimension_mul_with_unit!(
     => l_3::L3, l_3::CubicMeter
 );
 
+impl_dimension_mul_with_unit!(
+    L1, L1Unit,
+    l_n1::LN1, l_n1::LN1Unit
+    => scalar, ()
+);
+
 
 impl_dimension_div_with_unit!(
     l_1::L1, l_1::L1Unit,

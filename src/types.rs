@@ -63,6 +63,12 @@ pub use l_2 as area;
 pub mod l_3;
 pub use l_3 as volume;
 
+pub mod l_n1;
+
+pub mod l_n2;
+
+pub mod l_n3;
+
 pub mod m_1;
 pub use m_1 as mass;
 
