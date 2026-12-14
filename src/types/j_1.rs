@@ -5,7 +5,7 @@ use core::marker::PhantomData;
 
 use crate::{Dimension, QuantityNum, Unit};
 
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct J1<V, U>
 where
     V: QuantityNum,

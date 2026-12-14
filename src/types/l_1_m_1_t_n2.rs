@@ -9,7 +9,7 @@ use crate::{Dimension, QuantityNum, Unit};
 pub type Force<V, U> = L1_M1_TN2<V, U>;
 
 #[allow(non_camel_case_types)]
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct L1_M1_TN2<V, U>
 where
     V: QuantityNum,

@@ -22,7 +22,7 @@ impl LinearScale for f64 {
     }
 }
 
-pub trait Dimension {
+pub trait Dimension: {
     type ValueType: QuantityNum;
 
     /// Returns a reference to the underlying value of the dimension.

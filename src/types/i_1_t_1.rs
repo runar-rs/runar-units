@@ -8,7 +8,7 @@ use crate::{Dimension, QuantityNum, Unit};
 pub type ElectricCharge<V, U> = I1_T1<V, U>;
 
 #[allow(non_camel_case_types)]
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct I1_T1<V, U>
 where
     V: QuantityNum,

@@ -7,7 +7,7 @@ use crate::types::*;
 
 pub type Area<V, U> = L2<V, U>;
 
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct L2<V, U>
 where
     V: QuantityNum,

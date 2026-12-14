@@ -8,7 +8,7 @@ use crate::{Dimension, QuantityNum, Unit};
 use crate::types::*;
 
 pub type Length<V, U> = L1<V, U>;
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct L1<V, U>
 where
     V: QuantityNum,
@@ -65,19 +65,6 @@ impl_dimension_div_with_unit!(
     t_1::T1, t_1::T1Unit
     => l_1_t_n1::L1_TN1, l_1_t_n1::MeterPerSecond
 );
-/// `PartialEq` with same `ValueType` and same Unit
-impl<V: QuantityNum + PartialEq, U: L1Unit> PartialEq for L1<V, U> {
-    fn eq(&self, other: &Self) -> bool {
-        self.value == other.value
-    }
-}
-
-/// `PartialOrd` with same `ValueType` and same Unit
-impl<V: QuantityNum + PartialOrd, U: L1Unit> PartialOrd for L1<V, U> {
-    fn partial_cmp(&self, other: &Self) -> Option<core::cmp::Ordering> {
-        self.value.partial_cmp(&other.value)
-    }
-}
 
 impl<U: L1Unit> L1<f64, U> {
     #[deprecated(note = "Use the implementation of the unit instead, e.g., `Meter::new(value)`")]

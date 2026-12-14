@@ -8,7 +8,7 @@ use crate::types::*;
 pub type Time<V, U> = T1<V, U>;
 /// T1 is a dimension for time, with a value type V and a unit U. The unit U must implement the
 /// `T1Unit` trait, which is a marker trait for units that represent time.
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct T1<V, U>
 where
     V: QuantityNum,

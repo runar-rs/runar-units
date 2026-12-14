@@ -7,7 +7,7 @@ use crate::{Dimension, QuantityNum, Unit};
 use crate::types::*;
 
 #[allow(non_camel_case_types)]
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct J1_Sr1<V, U>
 where
     V: QuantityNum,

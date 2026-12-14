@@ -7,7 +7,7 @@ use crate::types::*;
 
 pub type Mass<V, U> = M1<V, U>;
 
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct M1<V, U>
 where
     V: QuantityNum,

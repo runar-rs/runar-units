@@ -6,7 +6,7 @@ use core::marker::PhantomData;
 use crate::{Dimension, Unit, QuantityNum};
 
 #[allow(non_camel_case_types)]
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct TN1_Theta1<V, U>
 where
     V: QuantityNum,

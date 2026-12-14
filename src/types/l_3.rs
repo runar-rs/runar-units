@@ -5,7 +5,7 @@ use core::marker::PhantomData;
 use crate::types::*;
 use crate::{Dimension, QuantityNum, Unit};
 
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct L3<V, U>
 where
     V: QuantityNum,

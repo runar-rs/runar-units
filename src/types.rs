@@ -81,6 +81,10 @@ pub use sr_1 as solid_angle;
 pub mod t_1;
 pub use t_1 as time;
 
+pub mod t_2;
+
+pub mod t_3;
+
 pub mod t_n1;
 pub use t_n1 as frequency;
 

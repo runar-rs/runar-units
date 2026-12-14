@@ -6,7 +6,7 @@ use crate::types::*;
 
 
 #[allow(non_camel_case_types)]
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct L1_M1<V: QuantityNum, U: L1_M1Unit> {
     pub(crate) unit: PhantomData<U>,
     pub(crate) value: V,

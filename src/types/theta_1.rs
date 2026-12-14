@@ -6,7 +6,7 @@ use core::marker::PhantomData;
 use crate::{Dimension, QuantityNum, Unit};
 
 pub type ThermodynamicTemperature<V, U> = Theta1<V, U>;
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct Theta1<V, U>
 where
     V: QuantityNum,

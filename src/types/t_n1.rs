@@ -6,7 +6,7 @@ use core::marker::PhantomData;
 use crate::{Dimension, QuantityNum, Unit};
 use crate::types::*;
 
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct TN1<V, U>
 where
     V: QuantityNum,

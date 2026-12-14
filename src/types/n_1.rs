@@ -7,7 +7,7 @@ use crate::{Dimension, QuantityNum, Unit};
 
 pub type AmountOfSubstance<V, U> = N1<V, U>;
 
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 pub struct N1<V, U>
 where
     V: QuantityNum,
